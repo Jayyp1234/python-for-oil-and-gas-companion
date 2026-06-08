@@ -1,0 +1,20 @@
+title: "Compression Staging - Horsepower & Discharge Temperature vs. Stages"
+
+bookRef:
+  chapter: 15
+  number: "15.7"
+  slug: "15-gas-engineering"
+
+track: core
+difficulty: 2
+estimatedMinutes: 22
+
+tags:
+  - gas-engineering
+  - compression
+  - staging
+  - horsepower
+  - discharge-temperature
+
+tolerance:
+  rel: 5e-3

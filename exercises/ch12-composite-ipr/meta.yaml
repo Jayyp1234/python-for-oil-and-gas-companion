@@ -1,0 +1,20 @@
+title: "Composite IPR Construction - Bubble-Point Transition Rate"
+
+bookRef:
+  chapter: 12
+  number: "12.3"
+  slug: "12-nodal-analysis"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+
+tags:
+  - nodal-analysis
+  - ipr
+  - composite-ipr
+  - bubble-point
+  - vogel
+
+tolerance:
+  abs: 1.0

@@ -1,0 +1,15 @@
+{
+  "name": "poag-companion-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Validation/build pipeline for the Python for Oil & Gas exercises (runs each exercise in Pyodide).",
+  "scripts": {
+    "build": "node build-course.mjs",
+    "check": "node build-course.mjs --only"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0",
+    "pyodide": "^0.29.3"
+  }
+}

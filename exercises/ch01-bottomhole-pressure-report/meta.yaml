@@ -1,0 +1,36 @@
+title: "Bottomhole Pressure Report"
+
+bookRef:
+  chapter: 1
+  number: "1.4"
+  slug: "01-python-setup"
+
+track: core
+difficulty: 2
+estimatedMinutes: 12
+
+tags:
+  - drilling
+  - hydrostatic-pressure
+  - dictionaries
+  - list-comprehensions
+
+prerequisites:
+  - ch01-mud-weight-window
+
+tolerance:
+  abs: 1.0e-6
+
+fixtures:
+  - name: "Normal drilling"
+    p_surface: 200
+    mw: 10.0
+    tvd: 8000
+  - name: "High-pressure zone"
+    p_surface: 500
+    mw: 14.0
+    tvd: 12000
+  - name: "Shallow well"
+    p_surface: 100
+    mw: 8.6
+    tvd: 3500

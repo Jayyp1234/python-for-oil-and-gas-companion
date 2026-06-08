@@ -1,0 +1,21 @@
+title: "Undersaturated Reservoir OOIP (Havlena-Odeh)"
+
+bookRef:
+  chapter: 10
+  number: "10.2"
+  slug: "10-material-balance"
+
+track: core
+difficulty: 2
+estimatedMinutes: 20
+
+tags:
+  - material-balance
+  - havlena-odeh
+  - ooip
+  - undersaturated
+  - depletion-drive
+  - straight-line
+
+tolerance:
+  rel: 0.01

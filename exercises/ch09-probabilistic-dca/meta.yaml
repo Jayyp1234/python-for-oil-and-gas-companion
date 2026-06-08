@@ -1,0 +1,21 @@
+title: "Probabilistic P10/P50/P90 EUR"
+
+bookRef:
+  chapter: 9
+  number: "9.10"
+  slug: "09-decline-curve-analysis"
+
+track: capstone
+difficulty: 3
+estimatedMinutes: 25
+
+tags:
+  - decline-curves
+  - eur
+  - probabilistic
+  - percentiles
+  - reserves
+  - uncertainty
+
+tolerance:
+  abs: 1.0

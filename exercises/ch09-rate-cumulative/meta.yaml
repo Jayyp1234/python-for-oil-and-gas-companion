@@ -1,0 +1,21 @@
+title: "Rate-Cumulative (q vs Np)"
+
+bookRef:
+  chapter: 9
+  number: "9.6"
+  slug: "09-decline-curve-analysis"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+
+tags:
+  - decline-curves
+  - exponential
+  - cumulative-production
+  - rate-cumulative
+  - eur
+  - matplotlib
+
+tolerance:
+  rel: 0.05

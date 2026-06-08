@@ -1,0 +1,23 @@
+title: "Tuning the QC Sensitivity - Recall/Precision vs Contamination"
+
+bookRef:
+  chapter: 18
+  number: "18.3"
+  slug: "18-unsupervised-learning"
+
+track: core
+difficulty: 2
+estimatedMinutes: 20
+timeLimitSec: 30
+
+tags:
+  - unsupervised-learning
+  - anomaly-detection
+  - isolation-forest
+  - log-qc
+  - recall-precision
+  - threshold-tuning
+  - machine-learning
+
+tolerance:
+  abs: 0.03

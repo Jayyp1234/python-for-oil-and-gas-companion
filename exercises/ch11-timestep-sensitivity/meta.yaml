@@ -1,0 +1,21 @@
+title: "Time-Step Sensitivity of the Implicit Simulator"
+
+bookRef:
+  chapter: 11
+  number: "11.5"
+  slug: "11-reservoir-simulation"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+
+tags:
+  - reservoir-simulation
+  - implicit
+  - time-step
+  - stability
+  - accuracy
+  - cfl
+
+tolerance:
+  rel: 0.001

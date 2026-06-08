@@ -1,0 +1,16 @@
+title: "Porosity-Permeability Crossplot"
+
+bookRef:
+  chapter: 5
+  number: "5.6"
+  slug: "05-visualization"
+
+track: core
+difficulty: 2
+estimatedMinutes: 12
+
+tags:
+  - matplotlib
+  - crossplot
+  - log-scale
+  - petrophysics

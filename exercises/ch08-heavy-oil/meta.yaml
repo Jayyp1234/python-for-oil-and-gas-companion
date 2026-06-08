@@ -1,0 +1,21 @@
+title: "Heavy-Oil Dead Viscosity vs API"
+
+bookRef:
+  chapter: 8
+  number: "8.9"
+  slug: "08-pvt-correlations"
+
+track: core
+difficulty: 2
+estimatedMinutes: 15
+
+tags:
+  - pvt
+  - viscosity
+  - beggs-robinson
+  - heavy-oil
+  - correlations
+  - numpy
+
+tolerance:
+  abs: 1.0e-6

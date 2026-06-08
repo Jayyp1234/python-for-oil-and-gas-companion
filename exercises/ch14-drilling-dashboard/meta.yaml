@@ -1,0 +1,22 @@
+title: "Drilling Performance Dashboard - One-Page Well Summary"
+
+bookRef:
+  chapter: 14
+  number: "14.10"
+  slug: "14-drilling-analytics"
+
+track: capstone
+difficulty: 3
+estimatedMinutes: 35
+
+tags:
+  - drilling
+  - dashboard
+  - capstone
+  - mse
+  - stick-slip
+  - cost
+  - reporting
+
+tolerance:
+  rel: 1e-3

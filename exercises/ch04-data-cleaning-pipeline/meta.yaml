@@ -1,0 +1,24 @@
+title: "Data Cleaning Pipeline"
+
+bookRef:
+  chapter: 4
+  number: "4.4"
+  slug: "04-numpy-pandas"
+
+track: capstone
+difficulty: 3
+estimatedMinutes: 25
+
+tags:
+  - pandas
+  - data-cleaning
+  - groupby
+  - interpolation
+  - real-world
+
+prerequisites:
+  - ch04-decline-rate
+  - ch02-daily-production-cleaner
+
+tolerance:
+  abs: 1.0e-6

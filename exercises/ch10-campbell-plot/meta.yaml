@@ -1,0 +1,21 @@
+title: "Campbell Plot - Flat Means Depletion"
+
+bookRef:
+  chapter: 10
+  number: "10.8"
+  slug: "10-material-balance"
+
+track: core
+difficulty: 2
+estimatedMinutes: 15
+
+tags:
+  - material-balance
+  - campbell-plot
+  - drive-mechanism
+  - ooip
+  - depletion
+  - diagnostics
+
+tolerance:
+  rel: 0.01

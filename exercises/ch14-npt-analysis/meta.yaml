@@ -1,0 +1,20 @@
+title: "Non-Productive Time Analysis - Productive vs NPT & Invisible Lost Time"
+
+bookRef:
+  chapter: 14
+  number: "14.7"
+  slug: "14-drilling-analytics"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+
+tags:
+  - drilling
+  - npt
+  - time-analysis
+  - invisible-lost-time
+  - cost
+
+tolerance:
+  abs: 0.1

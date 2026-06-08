@@ -1,0 +1,26 @@
+title: "Detecting a Decline-Regime Change"
+
+bookRef:
+  chapter: 9
+  number: "9.7"
+  slug: "09-decline-curve-analysis"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 25
+
+tags:
+  - decline-curves
+  - hyperbolic
+  - curve-fit
+  - eur
+  - regime-change
+
+prerequisites:
+  - ch05-decline-comparison
+
+# Most checks grade physical relationships and EUR gaps; the few numeric
+# anchors pass an explicit tol= at the call site (meta tolerance is not
+# auto-applied by the grader).
+tolerance:
+  rel: 0.02

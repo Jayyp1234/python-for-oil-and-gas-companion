@@ -1,0 +1,22 @@
+title: "Productivity Index"
+
+bookRef:
+  chapter: 2
+  number: "2.2"
+  slug: "02-python-essentials"
+
+track: core
+difficulty: 1
+estimatedMinutes: 10
+
+tags:
+  - production
+  - well-performance
+  - validation
+  - tuple-return
+
+prerequisites:
+  - ch02-pressure-gradient
+
+tolerance:
+  abs: 1.0e-9

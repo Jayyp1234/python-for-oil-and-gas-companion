@@ -1,0 +1,22 @@
+title: "Unit Converter for Log Data"
+
+bookRef:
+  chapter: 6
+  number: "6.4"
+  slug: "06-petroleum-data"
+
+track: core
+difficulty: 2
+estimatedMinutes: 15
+
+tags:
+  - pandas
+  - unit-conversion
+  - well-logs
+  - data-engineering
+
+prerequisites:
+  - ch06-las-inspection
+
+tolerance:
+  abs: 1.0e-3

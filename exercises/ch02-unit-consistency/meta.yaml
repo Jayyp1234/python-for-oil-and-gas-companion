@@ -1,0 +1,23 @@
+title: "Unit Consistency Checker"
+
+bookRef:
+  chapter: 2
+  number: "2.5"
+  slug: "02-python-essentials"
+
+track: core
+difficulty: 2
+estimatedMinutes: 12
+
+tags:
+  - units
+  - validation
+  - hydrostatic-pressure
+  - error-handling
+
+prerequisites:
+  - ch02-pressure-gradient
+  - ch01-unit-converter
+
+tolerance:
+  abs: 1.0e-6

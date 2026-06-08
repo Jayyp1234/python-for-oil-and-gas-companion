@@ -1,0 +1,23 @@
+title: "Find the Real Underperformer - Difficulty-Normalised Drilling Cost"
+
+bookRef:
+  chapter: 19
+  number: "19.5"
+  slug: "19-real-world-projects"
+
+track: core
+difficulty: 2
+estimatedMinutes: 16
+
+timeLimitSec: 30
+
+tags:
+  - drilling
+  - benchmarking
+  - cost-per-foot
+  - normalisation
+  - capstone
+  - petroleum-engineering
+
+tolerance:
+  abs: 1.0

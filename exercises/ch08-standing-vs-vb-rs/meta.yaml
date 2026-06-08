@@ -1,0 +1,21 @@
+title: "Standing vs. Vasquez-Beggs Rs"
+
+bookRef:
+  chapter: 8
+  number: "8.1"
+  slug: "08-pvt-correlations"
+
+track: core
+difficulty: 2
+estimatedMinutes: 15
+
+tags:
+  - pvt
+  - solution-gor
+  - standing
+  - vasquez-beggs
+  - correlations
+  - numpy
+
+tolerance:
+  abs: 1.0e-4

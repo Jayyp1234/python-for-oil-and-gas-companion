@@ -1,0 +1,20 @@
+title: "Water Disposal Cost - Net-Revenue Allocation"
+
+bookRef:
+  chapter: 13
+  number: "13.3"
+  slug: "13-production-optimization"
+
+track: core
+difficulty: 2
+estimatedMinutes: 20
+
+tags:
+  - production-optimization
+  - net-revenue
+  - water-disposal
+  - linear-programming
+  - economics
+
+tolerance:
+  abs: 1.0

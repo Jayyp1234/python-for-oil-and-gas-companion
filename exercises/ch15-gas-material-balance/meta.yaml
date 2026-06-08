@@ -1,0 +1,20 @@
+title: "Gas Material Balance - P/Z Plot & Original Gas In Place"
+
+bookRef:
+  chapter: 15
+  number: "15.3"
+  slug: "15-gas-engineering"
+
+track: core
+difficulty: 2
+estimatedMinutes: 20
+
+tags:
+  - gas-engineering
+  - material-balance
+  - p-over-z
+  - ogip
+  - reserves
+
+tolerance:
+  abs: 0.5

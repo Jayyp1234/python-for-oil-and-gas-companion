@@ -1,0 +1,20 @@
+title: "GR Endpoint Sensitivity"
+
+bookRef:
+  chapter: 7
+  number: "7.1"
+  slug: "07-well-log-analysis"
+
+track: core
+difficulty: 2
+estimatedMinutes: 15
+
+tags:
+  - vshale
+  - gamma-ray
+  - net-sand
+  - sensitivity
+  - numpy
+
+tolerance:
+  abs: 1.0e-6

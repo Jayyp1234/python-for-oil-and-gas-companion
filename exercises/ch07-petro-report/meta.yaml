@@ -1,0 +1,23 @@
+title: "Automated Petrophysical Report"
+
+bookRef:
+  chapter: 7
+  number: "7.10"
+  slug: "07-well-log-analysis"
+
+track: capstone
+difficulty: 3
+estimatedMinutes: 30
+
+tags:
+  - petrophysics
+  - capstone
+  - pipeline
+  - net-pay
+  - reporting
+
+prerequisites:
+  - ch07-pay-zone-hpt
+
+tolerance:
+  abs: 1.0e-4

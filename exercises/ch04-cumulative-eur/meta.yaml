@@ -1,0 +1,23 @@
+title: "Cumulative Production & EUR"
+
+bookRef:
+  chapter: 4
+  number: "4.6"
+  slug: "04-numpy-pandas"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+
+tags:
+  - numpy
+  - decline-curves
+  - integration
+  - regression
+  - eur
+
+prerequisites:
+  - ch04-decline-rate
+
+tolerance:
+  rel: 1.0e-4

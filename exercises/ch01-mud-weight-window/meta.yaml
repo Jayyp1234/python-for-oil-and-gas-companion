@@ -1,0 +1,21 @@
+title: "Mud Weight Window"
+
+bookRef:
+  chapter: 1
+  number: "1.2"
+  slug: "01-python-setup"
+
+track: warmup
+difficulty: 1
+estimatedMinutes: 8
+
+tags:
+  - drilling
+  - hydrostatic-pressure
+  - arithmetic
+  - lists
+
+prerequisites: []
+
+tolerance:
+  abs: 1.0e-6

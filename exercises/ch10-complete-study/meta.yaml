@@ -1,0 +1,25 @@
+title: "Complete Material Balance Study"
+
+bookRef:
+  chapter: 10
+  number: "10.10"
+  slug: "10-material-balance"
+
+track: capstone
+difficulty: 3
+estimatedMinutes: 30
+
+tags:
+  - material-balance
+  - havlena-odeh
+  - ooip
+  - drive-mechanism
+  - recovery-factor
+  - capstone
+
+prerequisites:
+  - ch10-undersaturated-ooip
+  - ch10-drive-diagnosis
+
+tolerance:
+  rel: 0.01

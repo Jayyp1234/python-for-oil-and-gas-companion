@@ -1,0 +1,20 @@
+title: "Density-Neutron Crossplot"
+
+bookRef:
+  chapter: 7
+  number: "7.3"
+  slug: "07-well-log-analysis"
+
+track: core
+difficulty: 2
+estimatedMinutes: 14
+
+tags:
+  - matplotlib
+  - crossplot
+  - density-neutron
+  - vshale
+  - petrophysics
+
+tolerance:
+  abs: 1.0e-6

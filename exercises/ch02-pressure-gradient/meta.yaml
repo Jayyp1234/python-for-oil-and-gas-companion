@@ -1,0 +1,22 @@
+title: "Formation Pressure Gradient"
+
+bookRef:
+  chapter: 2
+  number: "2.1"
+  slug: "02-python-essentials"
+
+track: core
+difficulty: 1
+estimatedMinutes: 10
+
+tags:
+  - drilling
+  - pressure-gradient
+  - conditionals
+  - tuple-return
+
+prerequisites:
+  - ch01-mud-weight-window
+
+tolerance:
+  abs: 1.0e-9

@@ -1,0 +1,20 @@
+title: "Grid-Refinement Study - When Does the Answer Stop Moving?"
+
+bookRef:
+  chapter: 11
+  number: "11.1"
+  slug: "11-reservoir-simulation"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 25
+
+tags:
+  - reservoir-simulation
+  - grid-refinement
+  - convergence
+  - finite-difference
+  - numerical-methods
+
+tolerance:
+  rel: 0.01

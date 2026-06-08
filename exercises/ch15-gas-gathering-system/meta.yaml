@@ -1,0 +1,21 @@
+title: "Gas Gathering System - Pipeline Sizing & Station Compression"
+
+bookRef:
+  chapter: 15
+  number: "15.8"
+  slug: "15-gas-engineering"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 30
+
+tags:
+  - gas-engineering
+  - gathering-system
+  - pipeline-sizing
+  - weymouth
+  - compression
+  - system-design
+
+tolerance:
+  abs: 1.0

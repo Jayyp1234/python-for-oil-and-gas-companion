@@ -1,0 +1,19 @@
+title: "Waterflood Surveillance Dashboard"
+
+bookRef:
+  chapter: 5
+  number: "5.2"
+  slug: "05-visualization"
+
+track: capstone
+difficulty: 3
+estimatedMinutes: 25
+
+tags:
+  - matplotlib
+  - subplots
+  - twinx
+  - waterflood
+
+prerequisites:
+  - ch05-decline-comparison

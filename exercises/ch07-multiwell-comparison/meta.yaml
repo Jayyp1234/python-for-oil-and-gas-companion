@@ -1,0 +1,23 @@
+title: "Multi-Well Comparison"
+
+bookRef:
+  chapter: 7
+  number: "7.6"
+  slug: "07-well-log-analysis"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 25
+
+tags:
+  - petrophysics
+  - net-pay
+  - archie
+  - pandas
+  - ranking
+
+prerequisites:
+  - ch07-dn-crossplot
+
+tolerance:
+  abs: 1.0e-6

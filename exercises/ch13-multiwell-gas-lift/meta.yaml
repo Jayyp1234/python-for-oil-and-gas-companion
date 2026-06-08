@@ -1,0 +1,21 @@
+title: "Multi-Well Gas Lift - Constrained Compressor Allocation"
+
+bookRef:
+  chapter: 13
+  number: "13.5"
+  slug: "13-production-optimization"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 30
+
+tags:
+  - production-optimization
+  - gas-lift
+  - scipy-minimize
+  - slsqp
+  - marginal-analysis
+  - constrained-optimization
+
+tolerance:
+  abs: 1.0

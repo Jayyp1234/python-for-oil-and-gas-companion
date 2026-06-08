@@ -1,0 +1,21 @@
+title: "DCA vs Volumetric Reserves"
+
+bookRef:
+  chapter: 9
+  number: "9.9"
+  slug: "09-decline-curve-analysis"
+
+track: core
+difficulty: 2
+estimatedMinutes: 15
+
+tags:
+  - decline-curves
+  - volumetric
+  - ooip
+  - eur
+  - reserves
+  - reconciliation
+
+tolerance:
+  abs: 1.0

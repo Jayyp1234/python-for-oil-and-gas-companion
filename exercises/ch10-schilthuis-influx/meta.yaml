@@ -1,0 +1,21 @@
+title: "Schilthuis Water Influx"
+
+bookRef:
+  chapter: 10
+  number: "10.6"
+  slug: "10-material-balance"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 25
+
+tags:
+  - material-balance
+  - water-influx
+  - schilthuis
+  - aquifer
+  - havlena-odeh
+  - ooip
+
+tolerance:
+  rel: 0.01

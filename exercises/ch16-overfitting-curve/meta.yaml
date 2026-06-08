@@ -1,0 +1,22 @@
+title: "The Overfitting Curve - Tree Depth and the Bias-Variance Sweet Spot"
+
+bookRef:
+  chapter: 16
+  number: "16.3"
+  slug: "16-ml-fundamentals"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+timeLimitSec: 30
+
+tags:
+  - machine-learning
+  - overfitting
+  - bias-variance
+  - cross-validation
+  - decision-tree
+  - regularization
+
+tolerance:
+  abs: 0.02

@@ -1,0 +1,19 @@
+title: "MSE Calculation - Drilling Efficiency from Mechanical Specific Energy"
+
+bookRef:
+  chapter: 14
+  number: "14.2"
+  slug: "14-drilling-analytics"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+
+tags:
+  - drilling
+  - mse
+  - mechanical-specific-energy
+  - efficiency
+
+tolerance:
+  rel: 1e-3

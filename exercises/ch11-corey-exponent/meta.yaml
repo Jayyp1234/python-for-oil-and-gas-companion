@@ -1,0 +1,20 @@
+title: "Corey Exponent Sensitivity"
+
+bookRef:
+  chapter: 11
+  number: "11.9"
+  slug: "11-reservoir-simulation"
+
+track: core
+difficulty: 2
+estimatedMinutes: 16
+
+tags:
+  - reservoir-simulation
+  - relative-permeability
+  - corey
+  - waterflood
+  - matplotlib
+
+tolerance:
+  abs: 1.0e-6

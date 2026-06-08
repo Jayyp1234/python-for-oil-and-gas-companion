@@ -1,0 +1,23 @@
+title: "Predict Water Saturation - Random Forest & Archie's Resistivity"
+
+bookRef:
+  chapter: 16
+  number: "16.1"
+  slug: "16-ml-fundamentals"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+timeLimitSec: 30
+
+tags:
+  - machine-learning
+  - regression
+  - random-forest
+  - water-saturation
+  - archie
+  - feature-importance
+  - petrophysics
+
+tolerance:
+  abs: 0.02

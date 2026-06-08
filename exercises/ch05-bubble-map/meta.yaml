@@ -1,0 +1,16 @@
+title: "Field Bubble Map"
+
+bookRef:
+  chapter: 5
+  number: "5.8"
+  slug: "05-visualization"
+
+track: core
+difficulty: 2
+estimatedMinutes: 12
+
+tags:
+  - matplotlib
+  - scatter
+  - spatial
+  - bubble-map

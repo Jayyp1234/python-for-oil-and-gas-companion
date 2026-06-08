@@ -1,0 +1,20 @@
+title: "Non-Linear Vshale (Larionov Tertiary)"
+
+bookRef:
+  chapter: 7
+  number: "7.2"
+  slug: "07-well-log-analysis"
+
+track: core
+difficulty: 2
+estimatedMinutes: 15
+
+tags:
+  - petrophysics
+  - vshale
+  - larionov
+  - gamma-ray
+  - numpy-vectorization
+
+tolerance:
+  abs: 1.0e-6

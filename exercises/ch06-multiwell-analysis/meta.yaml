@@ -1,0 +1,22 @@
+title: "Multi-Well Production Analysis"
+
+bookRef:
+  chapter: 6
+  number: "6.9"
+  slug: "06-petroleum-data"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 22
+
+tags:
+  - pandas
+  - matplotlib
+  - decline
+  - field-analysis
+
+prerequisites:
+  - ch06-well-merge
+
+tolerance:
+  abs: 1.0e-4

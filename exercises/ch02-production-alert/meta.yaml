@@ -1,0 +1,22 @@
+title: "Production Alert System"
+
+bookRef:
+  chapter: 2
+  number: "2.4"
+  slug: "02-python-essentials"
+
+track: core
+difficulty: 2
+estimatedMinutes: 12
+
+tags:
+  - production
+  - surveillance
+  - priority-ordered-conditionals
+  - control-flow
+
+prerequisites:
+  - ch02-pressure-gradient
+
+tolerance:
+  abs: 1.0e-9

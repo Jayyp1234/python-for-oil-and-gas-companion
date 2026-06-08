@@ -1,0 +1,26 @@
+title: "Daily Production Report Cleaner"
+
+bookRef:
+  chapter: 2
+  number: "2.6"
+  slug: "02-python-essentials"
+
+track: capstone
+difficulty: 3
+estimatedMinutes: 25
+
+tags:
+  - production
+  - data-cleaning
+  - try-except
+  - functions
+  - dict-aggregation
+  - real-world
+
+prerequisites:
+  - ch02-pressure-gradient
+  - ch02-production-alert
+  - ch02-unit-consistency
+
+tolerance:
+  abs: 1.0e-6

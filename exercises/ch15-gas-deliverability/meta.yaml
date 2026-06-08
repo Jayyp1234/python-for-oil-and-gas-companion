@@ -1,0 +1,18 @@
+title: "Gas Well Deliverability - Backpressure & Forchheimer AOF"
+
+bookRef:
+  chapter: 15
+  number: "15.4"
+  slug: "15-gas-engineering"
+
+track: core
+difficulty: 2
+estimatedMinutes: 22
+
+tags:
+  - gas-engineering
+  - deliverability
+  - aof
+  - backpressure
+  - forchheimer
+  - ipr

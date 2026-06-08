@@ -1,0 +1,22 @@
+title: "Tune the Alarm -- The Staleness Threshold"
+
+bookRef:
+  chapter: 20
+  number: "20.3"
+  slug: "20-dashboards-apps"
+
+track: core
+difficulty: 1
+estimatedMinutes: 14
+
+timeLimitSec: 30
+
+tags:
+  - dashboards
+  - alerting
+  - thresholds
+  - surveillance
+  - petroleum-engineering
+
+tolerance:
+  abs: 0.0

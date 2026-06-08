@@ -1,0 +1,21 @@
+title: "Full Nodal Analysis Report - Operating Point, Sensitivity & Recommendation"
+
+bookRef:
+  chapter: 12
+  number: "12.10"
+  slug: "12-nodal-analysis"
+
+track: capstone
+difficulty: 3
+estimatedMinutes: 40
+
+tags:
+  - nodal-analysis
+  - capstone
+  - tornado-chart
+  - sensitivity
+  - well-diagnosis
+  - recommendation
+
+tolerance:
+  abs: 30.0

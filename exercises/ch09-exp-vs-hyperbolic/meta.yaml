@@ -1,0 +1,20 @@
+title: "Exponential vs Hyperbolic"
+
+bookRef:
+  chapter: 9
+  number: "9.1"
+  slug: "09-decline-curve-analysis"
+
+track: core
+difficulty: 2
+estimatedMinutes: 20
+
+tags:
+  - decline-curves
+  - arps
+  - curve-fit
+  - eur
+  - rmse
+
+tolerance:
+  rel: 0.02

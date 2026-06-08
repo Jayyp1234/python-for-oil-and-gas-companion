@@ -1,0 +1,20 @@
+title: "Bit Run Analysis - Footage, ROP, MSE & Cost per Foot"
+
+bookRef:
+  chapter: 14
+  number: "14.3"
+  slug: "14-drilling-analytics"
+
+track: core
+difficulty: 2
+estimatedMinutes: 20
+
+tags:
+  - drilling
+  - bit-run
+  - rop
+  - cost-per-foot
+  - groupby
+
+tolerance:
+  rel: 1.0e-3

@@ -1,0 +1,24 @@
+title: "The b-Factor"
+
+bookRef:
+  chapter: 9
+  number: "9.2"
+  slug: "09-decline-curve-analysis"
+
+track: core
+difficulty: 1
+
+estimatedMinutes: 12
+
+tags:
+  - decline-curves
+  - arps
+  - hyperbolic
+  - curve-fit
+  - b-factor
+
+prerequisites:
+  - ch09-exp-vs-hyperbolic
+
+tolerance:
+  rel: 0.05

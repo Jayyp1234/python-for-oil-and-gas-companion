@@ -1,0 +1,22 @@
+title: "Integrated Gas Field Development - Wells, Pipeline, Compression & Reserves"
+
+bookRef:
+  chapter: 15
+  number: "15.10"
+  slug: "15-gas-engineering"
+
+track: capstone
+difficulty: 3
+estimatedMinutes: 40
+
+tags:
+  - gas-engineering
+  - field-development
+  - capstone
+  - weymouth
+  - compression
+  - reserves
+  - economics
+
+tolerance:
+  rel: 1.0e-3

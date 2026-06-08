@@ -1,0 +1,20 @@
+title: "Wellhead Pressure Sensitivity - When the Well Dies"
+
+bookRef:
+  chapter: 12
+  number: "12.7"
+  slug: "12-nodal-analysis"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 26
+
+tags:
+  - nodal-analysis
+  - sensitivity
+  - wellhead-pressure
+  - well-death
+  - operating-point
+
+tolerance:
+  abs: 30.0

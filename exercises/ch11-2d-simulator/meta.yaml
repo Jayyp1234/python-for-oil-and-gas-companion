@@ -1,0 +1,22 @@
+title: "Capstone - A 2D Quarter-Five-Spot Pressure Solver"
+
+bookRef:
+  chapter: 11
+  number: "11.10"
+  slug: "11-reservoir-simulation"
+
+track: capstone
+difficulty: 3
+estimatedMinutes: 35
+
+tags:
+  - reservoir-simulation
+  - 2d
+  - five-spot
+  - sparse-matrix
+  - finite-difference
+  - peaceman-well
+  - capstone
+
+tolerance:
+  rel: 0.001

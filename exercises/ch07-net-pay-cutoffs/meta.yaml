@@ -1,0 +1,22 @@
+title: "Net Pay Cutoff Sensitivity"
+
+bookRef:
+  chapter: 7
+  number: "7.5"
+  slug: "07-well-log-analysis"
+
+track: core
+difficulty: 2
+estimatedMinutes: 15
+
+tags:
+  - petrophysics
+  - net-pay
+  - cutoffs
+  - economics
+
+prerequisites:
+  - ch07-archie-sensitivity
+
+tolerance:
+  abs: 1.0e-6

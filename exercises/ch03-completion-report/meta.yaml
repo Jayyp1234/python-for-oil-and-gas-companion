@@ -1,0 +1,22 @@
+title: "JSON Well Completion Report"
+
+bookRef:
+  chapter: 3
+  number: "3.4"
+  slug: "03-data-structures"
+
+track: core
+difficulty: 2
+estimatedMinutes: 12
+
+tags:
+  - json
+  - dictionaries
+  - completions
+  - perforations
+
+prerequisites:
+  - ch03-well-header-builder
+
+tolerance:
+  abs: 0.01

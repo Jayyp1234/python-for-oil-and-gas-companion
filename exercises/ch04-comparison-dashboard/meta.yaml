@@ -1,0 +1,22 @@
+title: "Multi-Well Comparison Dashboard"
+
+bookRef:
+  chapter: 4
+  number: "4.5"
+  slug: "04-numpy-pandas"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+
+tags:
+  - pandas
+  - matplotlib
+  - subplots
+  - dashboard
+
+prerequisites:
+  - ch04-production-loader
+
+tolerance:
+  abs: 1.0e-9

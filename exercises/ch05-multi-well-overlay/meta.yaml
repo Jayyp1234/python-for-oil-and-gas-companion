@@ -1,0 +1,16 @@
+title: "Multi-Well Production Overlay"
+
+bookRef:
+  chapter: 5
+  number: "5.5"
+  slug: "05-visualization"
+
+track: core
+difficulty: 2
+estimatedMinutes: 12
+
+tags:
+  - matplotlib
+  - production
+  - time-series
+  - multi-line

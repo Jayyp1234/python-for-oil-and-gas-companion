@@ -1,0 +1,19 @@
+title: "Well Header Builder"
+
+bookRef:
+  chapter: 3
+  number: "3.2"
+  slug: "03-data-structures"
+
+track: core
+difficulty: 2
+estimatedMinutes: 12
+
+tags:
+  - dictionaries
+  - validation
+  - kwargs
+  - error-handling
+
+prerequisites:
+  - ch03-casing-inventory

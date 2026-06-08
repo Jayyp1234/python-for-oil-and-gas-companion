@@ -1,0 +1,20 @@
+title: "Injection-Production Pair - Pressure Support & Mass Balance"
+
+bookRef:
+  chapter: 11
+  number: "11.3"
+  slug: "11-reservoir-simulation"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+
+tags:
+  - reservoir-simulation
+  - waterflood
+  - pressure-support
+  - mass-balance
+  - finite-difference
+
+tolerance:
+  abs: 1.0

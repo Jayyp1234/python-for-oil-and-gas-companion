@@ -1,0 +1,21 @@
+title: "Fractional Flow vs Mobility Ratio"
+
+bookRef:
+  chapter: 11
+  number: "11.6"
+  slug: "11-reservoir-simulation"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+
+tags:
+  - reservoir-simulation
+  - fractional-flow
+  - buckley-leverett
+  - mobility-ratio
+  - waterflood
+  - matplotlib
+
+tolerance:
+  abs: 0.01

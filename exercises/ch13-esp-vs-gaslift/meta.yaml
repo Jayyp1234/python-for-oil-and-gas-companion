@@ -1,0 +1,22 @@
+title: "ESP vs. Gas Lift Economic Comparison"
+
+bookRef:
+  chapter: 13
+  number: "13.9"
+  slug: "13-production-optimization"
+
+track: core
+difficulty: 2
+estimatedMinutes: 22
+
+tags:
+  - production-optimization
+  - economics
+  - npv
+  - artificial-lift
+  - esp
+  - gas-lift
+  - decline
+
+tolerance:
+  rel: 1.0e-4

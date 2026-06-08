@@ -1,0 +1,20 @@
+title: "Declining Reservoir Pressure - Stable-Limb Operating Point & Artificial-Lift Trigger"
+
+bookRef:
+  chapter: 12
+  number: "12.9"
+  slug: "12-nodal-analysis"
+
+track: core
+difficulty: 3
+estimatedMinutes: 26
+
+tags:
+  - nodal-analysis
+  - depletion
+  - reservoir-decline
+  - artificial-lift-trigger
+  - operating-point
+
+tolerance:
+  abs: 60.0

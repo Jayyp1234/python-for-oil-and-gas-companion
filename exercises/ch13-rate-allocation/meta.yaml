@@ -1,0 +1,20 @@
+title: "Basic Rate Allocation - Pipeline-Constrained Oil & Profit LP"
+
+bookRef:
+  chapter: 13
+  number: "13.1"
+  slug: "13-production-optimization"
+
+track: warmup
+difficulty: 1
+estimatedMinutes: 15
+
+tags:
+  - production-optimization
+  - linear-programming
+  - allocation
+  - scipy-linprog
+  - profit
+
+tolerance:
+  abs: 1.0

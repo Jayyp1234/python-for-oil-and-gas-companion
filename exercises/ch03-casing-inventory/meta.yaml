@@ -1,0 +1,19 @@
+title: "Casing String Inventory"
+
+bookRef:
+  chapter: 3
+  number: "3.1"
+  slug: "03-data-structures"
+
+track: core
+difficulty: 1
+estimatedMinutes: 10
+
+tags:
+  - drilling
+  - casing
+  - tuples
+  - lists
+
+prerequisites:
+  - ch02-pressure-gradient

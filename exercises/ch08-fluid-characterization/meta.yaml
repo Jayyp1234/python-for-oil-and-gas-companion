@@ -1,0 +1,21 @@
+title: "Complete Fluid Characterization"
+
+bookRef:
+  chapter: 8
+  number: "8.10"
+  slug: "08-pvt-correlations"
+
+track: capstone
+difficulty: 3
+estimatedMinutes: 20
+
+tags:
+  - pvt
+  - bubble-point
+  - standing
+  - beggs-robinson
+  - fluid-characterization
+  - capstone
+
+tolerance:
+  abs: 1.0e-6

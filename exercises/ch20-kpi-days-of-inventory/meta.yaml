@@ -1,0 +1,23 @@
+title: "A KPI That Changes the Call -- Days of Inventory"
+
+bookRef:
+  chapter: 20
+  number: "20.1"
+  slug: "20-dashboards-apps"
+
+track: core
+difficulty: 2
+estimatedMinutes: 16
+
+timeLimitSec: 30
+
+tags:
+  - dashboards
+  - surveillance
+  - kpi
+  - decline
+  - production
+  - petroleum-engineering
+
+tolerance:
+  abs: 1.0

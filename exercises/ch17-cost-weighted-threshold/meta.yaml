@@ -1,0 +1,23 @@
+title: "The Cost-Weighted Threshold - Pricing Missed Gas vs False Alarms"
+
+bookRef:
+  chapter: 17
+  number: "17.1"
+  slug: "17-supervised-learning"
+
+track: core
+difficulty: 2
+estimatedMinutes: 20
+timeLimitSec: 30
+
+tags:
+  - supervised-learning
+  - classification
+  - random-forest
+  - decision-threshold
+  - cost-sensitive
+  - rare-class
+  - facies
+
+tolerance:
+  abs: 1.0

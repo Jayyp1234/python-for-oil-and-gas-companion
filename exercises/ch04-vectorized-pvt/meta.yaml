@@ -1,0 +1,22 @@
+title: "Vectorized PVT Calculations"
+
+bookRef:
+  chapter: 4
+  number: "4.1"
+  slug: "04-numpy-pandas"
+
+track: core
+difficulty: 2
+estimatedMinutes: 10
+
+tags:
+  - numpy
+  - vectorization
+  - pvt
+  - bubble-point
+
+prerequisites:
+  - ch01-pressure-gradient-plot
+
+tolerance:
+  abs: 1.0e-9

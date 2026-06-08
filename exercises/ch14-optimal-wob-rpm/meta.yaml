@@ -1,0 +1,18 @@
+title: "Optimal WOB and RPM - Mining the Drilling Sweet Spot"
+
+bookRef:
+  chapter: 14
+  number: "14.5"
+  slug: "14-drilling-analytics"
+
+track: core
+difficulty: 2
+estimatedMinutes: 22
+
+tags:
+  - drilling
+  - optimization
+  - wob
+  - rpm
+  - groupby
+  - binning

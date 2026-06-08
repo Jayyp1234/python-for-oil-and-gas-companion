@@ -1,0 +1,19 @@
+title: "Pipeline Pressure Profile - P² is Linear, Pressure is Not"
+
+bookRef:
+  chapter: 15
+  number: "15.5"
+  slug: "15-gas-engineering"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+
+tags:
+  - gas-engineering
+  - pipeline-hydraulics
+  - pressure-profile
+  - general-flow
+
+tolerance:
+  abs: 0.1

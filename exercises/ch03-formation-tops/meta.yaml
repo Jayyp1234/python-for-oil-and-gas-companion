@@ -1,0 +1,22 @@
+title: "Formation Tops Database"
+
+bookRef:
+  chapter: 3
+  number: "3.9"
+  slug: "03-data-structures"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+
+tags:
+  - dictionaries
+  - geology
+  - formation-tops
+  - correlation
+
+prerequisites:
+  - ch03-production-comparison
+
+tolerance:
+  abs: 0.01

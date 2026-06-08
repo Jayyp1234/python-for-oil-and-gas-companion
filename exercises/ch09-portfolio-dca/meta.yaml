@@ -1,0 +1,21 @@
+title: "Portfolio DCA"
+
+bookRef:
+  chapter: 9
+  number: "9.8"
+  slug: "09-decline-curve-analysis"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 30
+
+tags:
+  - decline-curves
+  - arps-hyperbolic
+  - curve-fit
+  - eur
+  - portfolio
+  - matplotlib
+
+tolerance:
+  rel: 1.0e-6

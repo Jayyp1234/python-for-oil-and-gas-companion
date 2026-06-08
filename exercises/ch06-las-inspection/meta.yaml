@@ -1,0 +1,22 @@
+title: "LAS File Inspection"
+
+bookRef:
+  chapter: 6
+  number: "6.1"
+  slug: "06-petroleum-data"
+
+track: core
+difficulty: 1
+estimatedMinutes: 12
+
+tags:
+  - lasio
+  - well-logs
+  - headers
+  - data-quality
+
+prerequisites:
+  - ch03-las-explorer
+
+tolerance:
+  abs: 0.01

@@ -1,0 +1,24 @@
+title: "Temperature Gradient"
+
+bookRef:
+  chapter: 2
+  number: "2.3"
+  slug: "02-python-essentials"
+
+track: core
+difficulty: 2
+estimatedMinutes: 15
+
+tags:
+  - drilling
+  - geothermal-gradient
+  - matplotlib
+  - numpy
+  - lists
+
+prerequisites:
+  - ch02-pressure-gradient
+  - ch01-pressure-gradient-plot
+
+tolerance:
+  abs: 1.0e-6

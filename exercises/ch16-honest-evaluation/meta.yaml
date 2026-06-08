@@ -1,0 +1,23 @@
+title: "Honest vs. Dishonest Evaluation - Data Leakage, Held-Out Test, and Cross-Validation"
+
+bookRef:
+  chapter: 16
+  number: "16.4"
+  slug: "16-ml-fundamentals"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 16
+
+tags:
+  - machine-learning
+  - model-evaluation
+  - data-leakage
+  - cross-validation
+  - train-test-split
+  - random-forest
+
+timeLimitSec: 30
+
+tolerance:
+  abs: 0.02

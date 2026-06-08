@@ -1,0 +1,10 @@
+# Python dependencies for the Python for Oil & Gas companion.
+# These are the scientific-Python stack the book and every exercise run on.
+# Versions are the ones the book was developed and verified against; newer
+# patch releases are generally fine.
+numpy==2.0.2
+pandas==2.3.3
+scikit-learn==1.6.1
+scipy==1.13.1
+matplotlib>=3.8
+lasio>=0.31        # reading .las wireline-log files (Chapter 7)

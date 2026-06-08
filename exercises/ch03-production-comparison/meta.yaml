@@ -1,0 +1,23 @@
+title: "Multi-Well Production Comparison"
+
+bookRef:
+  chapter: 3
+  number: "3.8"
+  slug: "03-data-structures"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+
+tags:
+  - dictionaries
+  - production
+  - gor
+  - water-cut
+  - subplots
+
+prerequisites:
+  - ch03-water-cut-trend
+
+tolerance:
+  abs: 1.0e-6

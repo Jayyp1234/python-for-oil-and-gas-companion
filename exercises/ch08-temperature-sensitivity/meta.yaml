@@ -1,0 +1,21 @@
+title: "Bubble Point vs. Temperature"
+
+bookRef:
+  chapter: 8
+  number: "8.8"
+  slug: "08-pvt-correlations"
+
+track: core
+difficulty: 2
+estimatedMinutes: 15
+
+tags:
+  - pvt
+  - bubble-point
+  - standing
+  - sensitivity
+  - temperature
+  - numpy
+
+tolerance:
+  abs: 1.0e-4

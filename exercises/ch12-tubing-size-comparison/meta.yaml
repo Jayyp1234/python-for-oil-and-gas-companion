@@ -1,0 +1,21 @@
+title: "Tubing Size Comparison - TPR Curves Across Tubing IDs"
+
+bookRef:
+  chapter: 12
+  number: "12.5"
+  slug: "12-nodal-analysis"
+
+track: core
+difficulty: 2
+estimatedMinutes: 22
+
+tags:
+  - nodal-analysis
+  - tpr
+  - vlp
+  - beggs-brill
+  - tubing-sizing
+  - multiphase-flow
+
+tolerance:
+  abs: 25.0

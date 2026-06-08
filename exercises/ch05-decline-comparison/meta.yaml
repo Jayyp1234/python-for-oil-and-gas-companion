@@ -1,0 +1,20 @@
+title: "Decline Rate Comparison"
+
+bookRef:
+  chapter: 5
+  number: "5.1"
+  slug: "05-visualization"
+
+track: core
+difficulty: 2
+estimatedMinutes: 15
+
+tags:
+  - matplotlib
+  - decline-curves
+  - semi-log
+  - subplots
+
+prerequisites:
+  - ch04-cumulative-eur
+  - ch01-pressure-gradient-plot

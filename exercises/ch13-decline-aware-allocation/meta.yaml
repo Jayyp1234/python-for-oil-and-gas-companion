@@ -1,0 +1,21 @@
+title: "Decline-Aware Allocation - 12-Month Re-Optimization"
+
+bookRef:
+  chapter: 13
+  number: "13.8"
+  slug: "13-production-optimization"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 30
+
+tags:
+  - production-optimization
+  - decline-curve
+  - arps
+  - linear-programming
+  - time-series
+  - re-optimization
+
+tolerance:
+  abs: 1.0

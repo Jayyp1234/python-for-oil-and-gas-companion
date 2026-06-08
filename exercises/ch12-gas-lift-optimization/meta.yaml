@@ -1,0 +1,21 @@
+title: "Gas Lift Optimization - Operating Point, Incremental Oil & Economics"
+
+bookRef:
+  chapter: 12
+  number: "12.8"
+  slug: "12-nodal-analysis"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 30
+
+tags:
+  - nodal-analysis
+  - artificial-lift
+  - gas-lift
+  - economics
+  - optimization
+  - operating-point
+
+tolerance:
+  abs: 1.0

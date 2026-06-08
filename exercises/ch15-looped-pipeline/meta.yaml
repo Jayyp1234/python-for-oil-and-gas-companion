@@ -1,0 +1,21 @@
+title: "Looped Pipeline - Debottlenecking with a Parallel Line"
+
+bookRef:
+  chapter: 15
+  number: "15.6"
+  slug: "15-gas-engineering"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 28
+
+tags:
+  - gas-engineering
+  - pipeline-hydraulics
+  - weymouth
+  - looping
+  - debottleneck
+  - economics
+
+tolerance:
+  abs: 0.05

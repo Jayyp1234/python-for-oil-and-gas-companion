@@ -1,0 +1,18 @@
+title: "Anomaly Detection Tuning - Surveillance Window & Sigma Sweep"
+
+bookRef:
+  chapter: 13
+  number: "13.7"
+  slug: "13-production-optimization"
+
+track: core
+difficulty: 2
+estimatedMinutes: 22
+
+tags:
+  - production-optimization
+  - surveillance
+  - anomaly-detection
+  - rolling-statistics
+  - pandas
+  - tuning

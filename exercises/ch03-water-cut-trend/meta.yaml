@@ -1,0 +1,23 @@
+title: "Water Cut Trend Classifier"
+
+bookRef:
+  chapter: 3
+  number: "3.6"
+  slug: "03-data-structures"
+
+track: core
+difficulty: 2
+estimatedMinutes: 12
+
+tags:
+  - production
+  - surveillance
+  - lists
+  - control-flow
+
+prerequisites:
+  - ch03-data-reconciliation
+  - ch02-production-alert
+
+tolerance:
+  abs: 1.0e-9

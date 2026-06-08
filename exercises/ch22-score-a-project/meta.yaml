@@ -1,0 +1,21 @@
+title: "Score, Then Fix, a Project -- The Portfolio Rubric"
+
+bookRef:
+  chapter: 22
+  number: "22.2"
+  slug: "22-career-next-steps"
+
+track: core
+difficulty: 1
+estimatedMinutes: 14
+
+timeLimitSec: 20
+
+tags:
+  - career
+  - portfolio
+  - self-assessment
+  - code-quality
+
+tolerance:
+  abs: 0.0

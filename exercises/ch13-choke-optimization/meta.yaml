@@ -1,0 +1,21 @@
+title: "Choke Size Optimization - Nodal Sizing at the Separator Floor"
+
+bookRef:
+  chapter: 13
+  number: "13.6"
+  slug: "13-production-optimization"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 30
+
+tags:
+  - production-optimization
+  - choke
+  - nodal-analysis
+  - ipr
+  - constrained-optimization
+  - root-finding
+
+tolerance:
+  abs: 0.005

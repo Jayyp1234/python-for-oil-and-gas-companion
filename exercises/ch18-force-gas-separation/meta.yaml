@@ -1,0 +1,23 @@
+title: "Force the Gas Sand to Separate - A Physics Feature for Clustering"
+
+bookRef:
+  chapter: 18
+  number: "18.1"
+  slug: "18-unsupervised-learning"
+
+track: core
+difficulty: 2
+estimatedMinutes: 22
+timeLimitSec: 30
+
+tags:
+  - unsupervised-learning
+  - kmeans
+  - clustering
+  - feature-engineering
+  - electrofacies
+  - petrophysics
+  - machine-learning
+
+tolerance:
+  abs: 0.02

@@ -1,0 +1,21 @@
+title: "Gas Dehydration - Water Content & Dew-Point Spec"
+
+bookRef:
+  chapter: 15
+  number: "15.9"
+  slug: "15-gas-engineering"
+
+track: core
+difficulty: 2
+estimatedMinutes: 22
+
+tags:
+  - gas-engineering
+  - dehydration
+  - water-content
+  - bukacek
+  - mcketta-wehe
+  - dew-point
+
+tolerance:
+  abs: 0.5

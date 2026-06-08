@@ -1,0 +1,24 @@
+title: "Data Quality Dashboard"
+
+bookRef:
+  chapter: 6
+  number: "6.10"
+  slug: "06-petroleum-data"
+
+track: capstone
+difficulty: 3
+estimatedMinutes: 30
+
+tags:
+  - pandas
+  - data-quality
+  - dashboard
+  - capstone
+
+prerequisites:
+  - ch06-production-loader
+  - ch06-gap-analysis
+  - ch06-outlier-detection
+
+tolerance:
+  abs: 1.0e-2

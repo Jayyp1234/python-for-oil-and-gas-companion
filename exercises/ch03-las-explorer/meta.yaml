@@ -1,0 +1,23 @@
+title: "LAS File Explorer"
+
+bookRef:
+  chapter: 3
+  number: "3.5"
+  slug: "03-data-structures"
+
+track: capstone
+difficulty: 3
+estimatedMinutes: 25
+
+tags:
+  - las
+  - file-io
+  - well-logs
+  - parsing
+  - dictionaries
+  - statistics
+
+prerequisites:
+  - ch03-casing-inventory
+  - ch03-well-header-builder
+  - ch02-daily-production-cleaner

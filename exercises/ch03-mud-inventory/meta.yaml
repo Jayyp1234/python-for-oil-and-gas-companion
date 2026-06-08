@@ -1,0 +1,19 @@
+title: "Drilling Fluid Inventory"
+
+bookRef:
+  chapter: 3
+  number: "3.7"
+  slug: "03-data-structures"
+
+track: core
+difficulty: 2
+estimatedMinutes: 15
+
+tags:
+  - drilling
+  - mud
+  - dictionaries
+  - error-handling
+
+prerequisites:
+  - ch03-well-header-builder

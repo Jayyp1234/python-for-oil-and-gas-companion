@@ -1,0 +1,20 @@
+title: "Build a PVT Report"
+
+bookRef:
+  chapter: 8
+  number: "8.7"
+  slug: "08-pvt-correlations"
+
+track: capstone
+difficulty: 3
+estimatedMinutes: 25
+
+tags:
+  - pvt
+  - bubble-point
+  - solution-gas
+  - oil-viscosity
+  - correlations
+
+tolerance:
+  abs: 1.0e-4

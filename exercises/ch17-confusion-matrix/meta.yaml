@@ -1,0 +1,20 @@
+title: "Reading a Confusion Matrix - The Most-Confused Facies Pair"
+
+bookRef:
+  chapter: 17
+  number: "17.2"
+  slug: "17-supervised-learning"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+timeLimitSec: 30
+
+tags:
+  - supervised-learning
+  - classification
+  - confusion-matrix
+  - logistic-regression
+  - random-forest
+  - model-comparison
+  - facies

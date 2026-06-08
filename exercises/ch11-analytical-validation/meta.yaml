@@ -1,0 +1,21 @@
+title: "Analytical Validation - Simulator vs the Ei Line-Source"
+
+bookRef:
+  chapter: 11
+  number: "11.7"
+  slug: "11-reservoir-simulation"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 30
+
+tags:
+  - reservoir-simulation
+  - pressure-transient
+  - line-source
+  - exponential-integral
+  - analytical-validation
+  - scipy
+
+tolerance:
+  rel: 0.12

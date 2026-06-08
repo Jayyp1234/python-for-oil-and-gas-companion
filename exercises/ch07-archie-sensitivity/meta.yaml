@@ -1,0 +1,20 @@
+title: "Archie Parameter Sensitivity"
+
+bookRef:
+  chapter: 7
+  number: "7.4"
+  slug: "07-well-log-analysis"
+
+track: core
+difficulty: 2
+estimatedMinutes: 15
+
+tags:
+  - archie
+  - water-saturation
+  - sensitivity
+  - petrophysics
+  - numpy
+
+tolerance:
+  abs: 1.0e-6

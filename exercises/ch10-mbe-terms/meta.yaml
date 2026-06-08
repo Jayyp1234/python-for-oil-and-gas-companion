@@ -1,0 +1,21 @@
+title: "MBE Term Identification"
+
+bookRef:
+  chapter: 10
+  number: "10.1"
+  slug: "10-material-balance"
+
+track: core
+difficulty: 2
+estimatedMinutes: 20
+
+tags:
+  - material-balance
+  - mbe
+  - havlena-odeh
+  - undersaturated
+  - drive-mechanism
+  - ooip
+
+tolerance:
+  rel: 1.0e-6

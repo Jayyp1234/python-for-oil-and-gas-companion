@@ -1,0 +1,22 @@
+title: "Catch the Unit Mix-up -- A Validating Request Handler"
+
+bookRef:
+  chapter: 21
+  number: "21.1"
+  slug: "21-cloud-deployment"
+
+track: core
+difficulty: 2
+estimatedMinutes: 16
+
+timeLimitSec: 30
+
+tags:
+  - deployment
+  - input-validation
+  - api
+  - data-quality
+  - petroleum-engineering
+
+tolerance:
+  abs: 0.0

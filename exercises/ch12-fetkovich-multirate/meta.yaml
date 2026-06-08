@@ -1,0 +1,21 @@
+title: "Fetkovich from Multi-Rate Test - Log-Log Deliverability Fit"
+
+bookRef:
+  chapter: 12
+  number: "12.4"
+  slug: "12-nodal-analysis"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 25
+
+tags:
+  - nodal-analysis
+  - ipr
+  - fetkovich
+  - well-test
+  - curve-fitting
+  - log-log
+
+tolerance:
+  rel: 1.0e-2

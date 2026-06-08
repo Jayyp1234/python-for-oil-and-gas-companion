@@ -1,0 +1,24 @@
+title: "The Cost of Choosing k Wrong - ARI vs k for Electrofacies"
+
+bookRef:
+  chapter: 18
+  number: "18.2"
+  slug: "18-unsupervised-learning"
+
+track: core
+difficulty: 1
+estimatedMinutes: 16
+
+timeLimitSec: 30
+
+tags:
+  - unsupervised-learning
+  - kmeans
+  - clustering
+  - model-selection
+  - adjusted-rand-index
+  - electrofacies
+  - machine-learning
+
+tolerance:
+  abs: 0.02

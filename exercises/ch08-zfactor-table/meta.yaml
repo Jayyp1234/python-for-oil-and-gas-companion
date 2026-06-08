@@ -1,0 +1,20 @@
+title: "Z-Factor Table via Dranchuk-Abou-Kassem"
+
+bookRef:
+  chapter: 8
+  number: "8.4"
+  slug: "08-pvt-correlations"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 25
+
+tags:
+  - z-factor
+  - dak
+  - real-gas
+  - pvt
+  - numpy
+
+tolerance:
+  abs: 1.0e-4

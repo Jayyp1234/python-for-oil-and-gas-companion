@@ -1,0 +1,20 @@
+title: "Adding a Gas Constraint - When Gas Handling Bites Before the Pipeline"
+
+bookRef:
+  chapter: 13
+  number: "13.2"
+  slug: "13-production-optimization"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+
+tags:
+  - production-optimization
+  - linear-programming
+  - gas-handling
+  - constraints
+  - scipy-linprog
+
+tolerance:
+  abs: 1.0

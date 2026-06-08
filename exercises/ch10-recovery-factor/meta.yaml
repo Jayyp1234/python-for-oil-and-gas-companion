@@ -1,0 +1,21 @@
+title: "Recovery Factor So Far"
+
+bookRef:
+  chapter: 10
+  number: "10.9"
+  slug: "10-material-balance"
+
+track: core
+difficulty: 1
+estimatedMinutes: 12
+
+tags:
+  - material-balance
+  - recovery-factor
+  - ooip
+  - havlena-odeh
+  - depletion-drive
+  - reserves
+
+tolerance:
+  rel: 1.0e-6

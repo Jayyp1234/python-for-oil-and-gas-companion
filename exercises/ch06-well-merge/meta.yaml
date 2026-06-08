@@ -1,0 +1,22 @@
+title: "Multi-Well Data Merge"
+
+bookRef:
+  chapter: 6
+  number: "6.5"
+  slug: "06-petroleum-data"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+
+tags:
+  - pandas
+  - merge
+  - allocation
+  - groupby
+
+prerequisites:
+  - ch04-allocation-reconciliation
+
+tolerance:
+  abs: 1.0e-2

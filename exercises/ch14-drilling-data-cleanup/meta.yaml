@@ -1,0 +1,16 @@
+title: "Drilling Data Cleanup - Filter to Active Drilling Intervals"
+
+bookRef:
+  chapter: 14
+  number: "14.1"
+  slug: "14-drilling-analytics"
+
+track: warmup
+difficulty: 1
+estimatedMinutes: 12
+
+tags:
+  - drilling
+  - data-cleaning
+  - pandas
+  - filtering

@@ -1,0 +1,20 @@
+title: "Gas Lift Marginal Analysis - Diminishing Returns"
+
+bookRef:
+  chapter: 13
+  number: "13.4"
+  slug: "13-production-optimization"
+
+track: warmup
+difficulty: 1
+estimatedMinutes: 15
+
+tags:
+  - production-optimization
+  - gas-lift
+  - marginal-analysis
+  - derivatives
+  - diminishing-returns
+
+tolerance:
+  rel: 1e-4

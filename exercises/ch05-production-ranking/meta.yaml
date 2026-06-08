@@ -1,0 +1,16 @@
+title: "Production Ranking Bar Chart"
+
+bookRef:
+  chapter: 5
+  number: "5.7"
+  slug: "05-visualization"
+
+track: core
+difficulty: 2
+estimatedMinutes: 12
+
+tags:
+  - matplotlib
+  - barh
+  - sorting
+  - ranking

@@ -1,0 +1,23 @@
+title: "LAS-Driven Petrophysics on OD-007"
+
+bookRef:
+  chapter: 7
+  number: "7.8"
+  slug: "07-well-log-analysis"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 25
+
+tags:
+  - lasio
+  - petrophysics
+  - net-pay
+  - archie
+  - pipeline
+
+prerequisites:
+  - ch07-net-pay-cutoffs
+
+tolerance:
+  abs: 1.0e-6

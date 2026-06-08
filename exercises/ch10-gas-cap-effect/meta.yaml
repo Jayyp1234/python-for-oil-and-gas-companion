@@ -1,0 +1,21 @@
+title: "Gas-Cap Effect on OOIP"
+
+bookRef:
+  chapter: 10
+  number: "10.5"
+  slug: "10-material-balance"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 25
+
+tags:
+  - material-balance
+  - mbe
+  - gas-cap
+  - drive-mechanism
+  - ooip
+  - havlena-odeh
+
+tolerance:
+  rel: 0.01

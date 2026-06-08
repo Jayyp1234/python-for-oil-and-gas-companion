@@ -1,0 +1,19 @@
+title: "Linear IPR - Straight-Line Inflow for an Undersaturated Reservoir"
+
+bookRef:
+  chapter: 12
+  number: "12.1"
+  slug: "12-nodal-analysis"
+
+track: warmup
+difficulty: 1
+estimatedMinutes: 12
+
+tags:
+  - nodal-analysis
+  - ipr
+  - productivity-index
+  - well-performance
+
+tolerance:
+  abs: 0.5

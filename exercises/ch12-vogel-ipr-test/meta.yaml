@@ -1,0 +1,20 @@
+title: "Vogel IPR from Test Data - Back-Solving Absolute Open Flow"
+
+bookRef:
+  chapter: 12
+  number: "12.2"
+  slug: "12-nodal-analysis"
+
+track: core
+difficulty: 2
+estimatedMinutes: 16
+
+tags:
+  - nodal-analysis
+  - ipr
+  - vogel
+  - saturated-reservoir
+  - well-test
+
+tolerance:
+  abs: 0.5

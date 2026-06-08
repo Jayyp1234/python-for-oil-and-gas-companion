@@ -1,0 +1,24 @@
+title: "Does the Stress Case Still Clear? - Break-even Oil Price"
+
+bookRef:
+  chapter: 19
+  number: "19.2"
+  slug: "19-real-world-projects"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+
+timeLimitSec: 30
+
+tags:
+  - economics
+  - npv
+  - break-even
+  - decline-curve
+  - reserves
+  - capstone
+  - petroleum-engineering
+
+tolerance:
+  abs: 1.0

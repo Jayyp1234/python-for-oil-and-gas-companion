@@ -1,0 +1,20 @@
+title: "Stick-Slip Severity Index - Torque CV & ROP Loss"
+
+bookRef:
+  chapter: 14
+  number: "14.4"
+  slug: "14-drilling-analytics"
+
+track: core
+difficulty: 2
+estimatedMinutes: 20
+
+tags:
+  - drilling
+  - stick-slip
+  - vibration
+  - rolling-window
+  - dysfunction
+
+tolerance:
+  abs: 0.02

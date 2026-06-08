@@ -1,0 +1,20 @@
+title: "Abandonment Rate Sensitivity"
+
+bookRef:
+  chapter: 9
+  number: "9.4"
+  slug: "09-decline-curve-analysis"
+
+track: core
+difficulty: 2
+estimatedMinutes: 15
+
+tags:
+  - decline-curves
+  - hyperbolic
+  - eur
+  - economic-limit
+  - reserves
+
+tolerance:
+  rel: 1.0e-6

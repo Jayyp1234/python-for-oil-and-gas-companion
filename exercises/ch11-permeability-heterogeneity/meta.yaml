@@ -1,0 +1,21 @@
+title: "Permeability Heterogeneity - A Low-k Streak Throttles the Flow"
+
+bookRef:
+  chapter: 11
+  number: "11.2"
+  slug: "11-reservoir-simulation"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 25
+
+tags:
+  - reservoir-simulation
+  - heterogeneity
+  - permeability
+  - transmissibility
+  - pressure-gradient
+  - finite-difference
+
+tolerance:
+  rel: 0.02

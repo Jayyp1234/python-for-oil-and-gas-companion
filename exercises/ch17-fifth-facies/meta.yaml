@@ -1,0 +1,22 @@
+title: "A Fifth Facies - Why a Distinct Rare Class Is Easy"
+
+bookRef:
+  chapter: 17
+  number: "17.4"
+  slug: "17-supervised-learning"
+
+track: core
+difficulty: 2
+estimatedMinutes: 16
+timeLimitSec: 30
+
+tags:
+  - machine-learning
+  - classification
+  - class-imbalance
+  - per-class-recall
+  - lithofacies
+  - random-forest
+
+tolerance:
+  abs: 0.05

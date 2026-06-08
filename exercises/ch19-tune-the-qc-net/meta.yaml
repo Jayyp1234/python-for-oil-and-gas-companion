@@ -1,0 +1,24 @@
+title: "Tune the QC Net - Precision vs Recall on a Logging Run"
+
+bookRef:
+  chapter: 19
+  number: "19.1"
+  slug: "19-real-world-projects"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+
+timeLimitSec: 30
+
+tags:
+  - quality-control
+  - isolation-forest
+  - anomaly-detection
+  - precision-recall
+  - well-logs
+  - capstone
+  - machine-learning
+
+tolerance:
+  abs: 0.0

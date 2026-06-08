@@ -1,0 +1,20 @@
+title: "The CFL Condition - Why Explicit Time-Stepping Pays the Price"
+
+bookRef:
+  chapter: 11
+  number: "11.4"
+  slug: "11-reservoir-simulation"
+
+track: core
+difficulty: 2
+estimatedMinutes: 12
+
+tags:
+  - reservoir-simulation
+  - cfl-condition
+  - stability
+  - explicit-vs-implicit
+  - time-stepping
+
+tolerance:
+  rel: 1.0e-9

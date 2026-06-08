@@ -1,0 +1,22 @@
+title: "Allocation Reconciliation"
+
+bookRef:
+  chapter: 4
+  number: "4.7"
+  slug: "04-numpy-pandas"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 20
+
+tags:
+  - pandas
+  - allocation
+  - reconciliation
+  - groupby
+
+prerequisites:
+  - ch04-comparison-dashboard
+
+tolerance:
+  abs: 1.0e-6

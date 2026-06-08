@@ -1,0 +1,19 @@
+title: "Data Gap Analysis"
+
+bookRef:
+  chapter: 6
+  number: "6.6"
+  slug: "06-petroleum-data"
+
+track: core
+difficulty: 2
+estimatedMinutes: 15
+
+tags:
+  - pandas
+  - datetime
+  - data-quality
+  - gaps
+
+prerequisites:
+  - ch06-production-loader

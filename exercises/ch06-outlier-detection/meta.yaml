@@ -1,0 +1,22 @@
+title: "Outlier Detection by Well"
+
+bookRef:
+  chapter: 6
+  number: "6.7"
+  slug: "06-petroleum-data"
+
+track: core
+difficulty: 2
+estimatedMinutes: 15
+
+tags:
+  - pandas
+  - statistics
+  - outliers
+  - data-quality
+
+prerequisites:
+  - ch06-production-loader
+
+tolerance:
+  abs: 1.0e-6

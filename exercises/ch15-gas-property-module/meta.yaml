@@ -1,0 +1,21 @@
+title: "Gas Property Module - Z, Bg, Density, Viscosity & Compressibility Table"
+
+bookRef:
+  chapter: 15
+  number: "15.2"
+  slug: "15-gas-engineering"
+
+track: core
+difficulty: 2
+estimatedMinutes: 22
+
+tags:
+  - gas-engineering
+  - pvt
+  - fvf
+  - viscosity
+  - compressibility
+  - dataframe
+
+tolerance:
+  rel: 1.0e-3

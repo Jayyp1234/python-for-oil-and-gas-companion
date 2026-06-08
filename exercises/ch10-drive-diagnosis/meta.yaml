@@ -1,0 +1,20 @@
+title: "Drive-Mechanism Diagnosis"
+
+bookRef:
+  chapter: 10
+  number: "10.3"
+  slug: "10-material-balance"
+
+track: core
+difficulty: 2
+estimatedMinutes: 15
+
+tags:
+  - material-balance
+  - drive-mechanism
+  - depletion-drive
+  - campbell-plot
+  - mbe
+
+tolerance:
+  rel: 0.01

@@ -1,0 +1,21 @@
+title: "Regional Comparison with Seaborn"
+
+bookRef:
+  chapter: 5
+  number: "5.4"
+  slug: "05-visualization"
+
+track: stretch
+difficulty: 2
+estimatedMinutes: 18
+
+tags:
+  - seaborn
+  - statistical-plots
+  - boxplot
+  - scatterplot
+  - barplot
+
+prerequisites:
+  - ch05-extended-log
+  - ch04-data-cleaning-pipeline

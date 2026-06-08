@@ -1,0 +1,24 @@
+title: "Feature Engineering Bake-Off - Does It Help the Linear Model or the Forest?"
+
+bookRef:
+  chapter: 16
+  number: "16.2"
+  slug: "16-ml-fundamentals"
+
+track: core
+difficulty: 2
+estimatedMinutes: 20
+
+timeLimitSec: 30
+
+tags:
+  - machine-learning
+  - feature-engineering
+  - cross-validation
+  - linear-regression
+  - random-forest
+  - interaction-terms
+  - petrophysics
+
+tolerance:
+  abs: 0.01

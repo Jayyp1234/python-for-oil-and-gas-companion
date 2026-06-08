@@ -1,0 +1,24 @@
+title: "Does More Data Beat a Better Threshold?"
+
+bookRef:
+  chapter: 17
+  number: "17.3"
+  slug: "17-supervised-learning"
+
+track: core
+difficulty: 2
+estimatedMinutes: 20
+timeLimitSec: 30
+
+tags:
+  - supervised-learning
+  - classification
+  - random-forest
+  - recall
+  - decision-threshold
+  - rare-class
+  - data-vs-tuning
+  - facies
+
+tolerance:
+  abs: 0.06

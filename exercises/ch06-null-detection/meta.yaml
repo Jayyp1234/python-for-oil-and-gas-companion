@@ -1,0 +1,22 @@
+title: "Null Value Detection"
+
+bookRef:
+  chapter: 6
+  number: "6.2"
+  slug: "06-petroleum-data"
+
+track: core
+difficulty: 2
+estimatedMinutes: 12
+
+tags:
+  - lasio
+  - well-logs
+  - data-quality
+  - missing-data
+
+prerequisites:
+  - ch06-las-inspection
+
+tolerance:
+  abs: 0.01

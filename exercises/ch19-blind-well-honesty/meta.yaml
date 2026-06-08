@@ -1,0 +1,24 @@
+title: "Blind-Well Honesty - Leave-One-Well-Out vs a Leaky Split"
+
+bookRef:
+  chapter: 19
+  number: "19.4"
+  slug: "19-real-world-projects"
+
+track: core
+difficulty: 3
+estimatedMinutes: 22
+
+timeLimitSec: 45
+
+tags:
+  - data-leakage
+  - cross-validation
+  - honest-evaluation
+  - well-logs
+  - porosity
+  - capstone
+  - machine-learning
+
+tolerance:
+  abs: 0.02

@@ -1,0 +1,20 @@
+title: "Offset Well Comparison - Composite Best Time-Depth Curve"
+
+bookRef:
+  chapter: 14
+  number: "14.8"
+  slug: "14-drilling-analytics"
+
+track: core
+difficulty: 2
+estimatedMinutes: 20
+
+tags:
+  - drilling
+  - offset-wells
+  - time-depth
+  - composite-curve
+  - interpolation
+
+tolerance:
+  abs: 0.01

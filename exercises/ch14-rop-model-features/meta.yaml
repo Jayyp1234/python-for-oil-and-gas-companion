@@ -1,0 +1,20 @@
+title: "ROP Model with Domain Features - Engineering Beats Raw Channels"
+
+bookRef:
+  chapter: 14
+  number: "14.6"
+  slug: "14-drilling-analytics"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 28
+
+tags:
+  - drilling
+  - machine-learning
+  - rop-prediction
+  - feature-engineering
+  - sklearn
+
+tolerance:
+  abs: 0.05

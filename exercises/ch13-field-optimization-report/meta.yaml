@@ -1,0 +1,21 @@
+title: "Full Field Optimization Report - Constrained Oil & Profit Allocation"
+
+bookRef:
+  chapter: 13
+  number: "13.10"
+  slug: "13-production-optimization"
+
+track: capstone
+difficulty: 3
+estimatedMinutes: 40
+
+tags:
+  - production-optimization
+  - capstone
+  - linear-programming
+  - field-allocation
+  - profit
+  - facility-constraints
+
+tolerance:
+  abs: 1.0

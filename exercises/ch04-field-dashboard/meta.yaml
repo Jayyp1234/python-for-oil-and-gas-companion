@@ -1,0 +1,24 @@
+title: "Field Summary Dashboard"
+
+bookRef:
+  chapter: 4
+  number: "4.10"
+  slug: "04-numpy-pandas"
+
+track: capstone
+difficulty: 3
+estimatedMinutes: 30
+
+tags:
+  - pandas
+  - dashboard
+  - subplots
+  - aggregation
+  - capstone
+
+prerequisites:
+  - ch04-comparison-dashboard
+  - ch04-well-ranking
+
+tolerance:
+  abs: 1.0e-6

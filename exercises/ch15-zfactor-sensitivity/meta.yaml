@@ -1,0 +1,20 @@
+title: "Z-Factor Sensitivity - Gas Gravity & the DAK Dip"
+
+bookRef:
+  chapter: 15
+  number: "15.1"
+  slug: "15-gas-engineering"
+
+track: warmup
+difficulty: 1
+estimatedMinutes: 15
+
+tags:
+  - gas-engineering
+  - z-factor
+  - dak
+  - pvt
+  - sensitivity
+
+tolerance:
+  rel: 1.0e-3

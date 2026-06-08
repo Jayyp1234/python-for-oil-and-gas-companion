@@ -1,0 +1,24 @@
+title: "The Over-Booking Trap - Capped vs Uncapped EUR"
+
+bookRef:
+  chapter: 19
+  number: "19.3"
+  slug: "19-real-world-projects"
+
+track: core
+difficulty: 2
+estimatedMinutes: 18
+
+timeLimitSec: 30
+
+tags:
+  - reserves
+  - eur
+  - arps-decline
+  - terminal-decline
+  - reserves-audit
+  - capstone
+  - petroleum-engineering
+
+tolerance:
+  abs: 1.0

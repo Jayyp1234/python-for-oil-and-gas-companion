@@ -1,0 +1,22 @@
+title: "Pick the Architecture -- Managed vs Self-Hosted Cost"
+
+bookRef:
+  chapter: 21
+  number: "21.2"
+  slug: "21-cloud-deployment"
+
+track: core
+difficulty: 1
+estimatedMinutes: 14
+
+timeLimitSec: 30
+
+tags:
+  - deployment
+  - cloud-cost
+  - economics
+  - capacity-planning
+  - petroleum-engineering
+
+tolerance:
+  abs: 0.01

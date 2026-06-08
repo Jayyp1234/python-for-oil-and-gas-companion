@@ -1,0 +1,23 @@
+title: "Catch the Flatline - Contextual vs. Magnitude Anomaly Detection"
+
+bookRef:
+  chapter: 18
+  number: "18.4"
+  slug: "18-unsupervised-learning"
+
+track: stretch
+difficulty: 3
+estimatedMinutes: 26
+timeLimitSec: 30
+
+tags:
+  - unsupervised-learning
+  - anomaly-detection
+  - isolation-forest
+  - rolling-statistics
+  - contextual-anomaly
+  - log-qc
+  - machine-learning
+
+tolerance:
+  abs: 0.05
